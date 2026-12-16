@@ -1,6 +1,0 @@
-NHOM A (AI-0) – SINH VIEN TU HOAN THIEN
-Theo SRS, khong su dung AI de viet ctdl.py, lich_sac.py va test_cua_toi.py.
-Hay tu cai dat cac phuong thuc tai vi tri # HOAN_THIEN va tu viet it nhat 6 ham test.
-Chay: python -m pytest -q
-Cac truong hop can tu kiem tra: rong, mot phan tu, lay het roi them lai,
-xoa node dau/giua/cuoi, undo/redo va thao tac moi sau undo.
